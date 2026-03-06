@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic AI Course - Under Construction</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000080;
+            color: #FFFF00;
+            font-family: 'Courier New', monospace;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .star {
+            position: absolute;
+            color: #FFFFFF;
+            animation: twinkle 1.5s infinite alternate;
+            font-size: 10px;
+        }
+
+        @keyframes twinkle {
+            0% { opacity: 0.3; }
+            100% { opacity: 1; }
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .marquee-top {
+            background: #FF0000;
+            color: #FFFFFF;
+            padding: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .marquee-top span {
+            display: inline-block;
+            animation: scroll-left 15s linear infinite;
+        }
+
+        @keyframes scroll-left {
+            0% { transform: translateX(100vw); }
+            100% { transform: translateX(-100%); }
+        }
+
+        h1 {
+            font-family: 'Press Start 2P', monospace;
+            font-size: 28px;
+            color: #00FF00;
+            text-shadow: 3px 3px #FF00FF, -1px -1px #00FFFF;
+            margin: 30px 0 10px;
+            line-height: 1.6;
+        }
+
+        .construction-gif {
+            font-size: 60px;
+            margin: 20px 0;
+            animation: bounce 0.5s infinite alternate;
+        }
+
+        @keyframes bounce {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-10px); }
+        }
+
+        .blink {
+            animation: blink-text 1s step-end infinite;
+        }
+
+        @keyframes blink-text {
+            0%, 100% { visibility: visible; }
+            50% { visibility: hidden; }
+        }
+
+        .under-construction {
+            font-family: 'Press Start 2P', monospace;
+            font-size: 18px;
+            color: #FF6600;
+            margin: 20px 0;
+        }
+
+        .info-box {
+            border: 3px double #00FFFF;
+            background: #000040;
+            padding: 20px;
+            margin: 30px auto;
+            max-width: 600px;
+            text-align: left;
+        }
+
+        .info-box h2 {
+            color: #00FFFF;
+            font-size: 18px;
+            margin-top: 0;
+            text-align: center;
+        }
+
+        .info-box ul {
+            color: #FFFFFF;
+            line-height: 2;
+            font-size: 14px;
+        }
+
+        .info-box li::marker {
+            color: #FF6600;
+        }
+
+        .counter {
+            font-family: 'Press Start 2P', monospace;
+            color: #FF00FF;
+            font-size: 12px;
+            margin: 30px 0;
+            background: #200020;
+            display: inline-block;
+            padding: 10px 20px;
+            border: 2px solid #FF00FF;
+        }
+
+        .counter span {
+            color: #00FF00;
+            font-size: 16px;
+        }
+
+        .guestbook {
+            margin: 30px 0;
+            font-size: 14px;
+            color: #AAAAAA;
+        }
+
+        .guestbook a {
+            color: #00FFFF;
+        }
+
+        .webring {
+            border-top: 2px dashed #FFFF00;
+            margin-top: 30px;
+            padding-top: 15px;
+            font-size: 11px;
+            color: #AAAAAA;
+        }
+
+        .email-link {
+            color: #00FF00;
+            text-decoration: none;
+        }
+
+        .email-link:hover {
+            color: #FF00FF;
+            text-decoration: underline;
+        }
+
+        .badge-row {
+            margin: 20px 0;
+            font-size: 28px;
+        }
+
+        .fire {
+            display: inline-block;
+            animation: fire-dance 0.3s infinite alternate;
+        }
+
+        .fire:nth-child(even) {
+            animation-delay: 0.15s;
+        }
+
+        @keyframes fire-dance {
+            0% { transform: scaleY(1); }
+            100% { transform: scaleY(1.15); }
+        }
+
+        hr {
+            border: none;
+            border-top: 2px solid #FFFF00;
+            margin: 20px 0;
+        }
+
+        .rainbow {
+            background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+            height: 4px;
+            margin: 15px 0;
+            animation: rainbow-shift 3s linear infinite;
+            background-size: 200% 100%;
+        }
+
+        @keyframes rainbow-shift {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
+        }
+
+        .hierarchical-date {
+            color: #AAAAAA;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="marquee-top">
+        <span>&#9733; &#9733; &#9733; WELCOME TO THE AGENTIC AI COURSE &#9733; &#9733; &#9733; THIS SITE IS UNDER CONSTRUCTION &#9733; &#9733; &#9733; BEST VIEWED IN NETSCAPE NAVIGATOR 4.0 AT 800x600 &#9733; &#9733; &#9733; COME BACK SOON &#9733; &#9733; &#9733;</span>
+    </div>
+
+    <div class="stars" id="stars" aria-hidden="true"></div>
+
+    <div class="container">
+        <div class="construction-gif" role="img" aria-label="Construction worker emoji">
+            &#128119;&#8205;&#9794;&#65039;
+        </div>
+
+        <h1>AI-Powered Productivity with Claude Code</h1>
+
+        <div class="rainbow" role="presentation"></div>
+
+        <p class="under-construction">
+            <span class="blink">&#9888; UNDER CONSTRUCTION &#9888;</span>
+        </p>
+
+        <div class="badge-row" role="presentation" aria-hidden="true">
+            <span class="fire">&#128293;</span>
+            <span class="fire">&#128293;</span>
+            <span class="fire">&#128293;</span>
+            <span>&#128187;</span>
+            <span class="fire">&#128293;</span>
+            <span class="fire">&#128293;</span>
+            <span class="fire">&#128293;</span>
+        </div>
+
+        <div class="info-box">
+            <h2>&#128218; Coming Soon: 7 Modules &#128218;</h2>
+            <ul>
+                <li>Module 1: What Is Claude Code?</li>
+                <li>Module 2: Getting Started</li>
+                <li>Module 3: Everyday Tasks</li>
+                <li>Module 4: Working with Files &amp; Documents</li>
+                <li>Module 5: Getting Better Results</li>
+                <li>Module 6: Customizing Your Setup</li>
+                <li>Module 7: What's Next &mdash; Team Use &amp; Beyond</li>
+            </ul>
+            <p style="color: #FFFF00; text-align: center; font-size: 12px;">
+                &#9989; Interactive quizzes with instant feedback<br>
+                &#9989; No coding experience required<br>
+                &#9989; Free for all Rutgers faculty &amp; staff
+            </p>
+        </div>
+
+        <div class="counter">
+            YOU ARE VISITOR #<span id="visitor-count"></span>
+        </div>
+
+        <div class="rainbow" role="presentation"></div>
+
+        <div class="guestbook">
+            <p>&#128231; Questions? Email the webmaster:
+                <a href="mailto:andnikif@camden.rutgers.edu" class="email-link">andnikif@camden.rutgers.edu</a>
+            </p>
+            <p style="font-size: 11px; color: #666666;">
+                This course was built live using Claude Code &mdash; the very tool it teaches.
+            </p>
+        </div>
+
+        <div class="webring">
+            <p>&#127760; Rutgers Camden School of Business &#127760;</p>
+            <p class="hierarchical-date">Last updated: <span id="last-updated"></span></p>
+            <p style="font-size: 10px; color: #555555;">
+                Made with &#10084;&#65039; and way too many &lt;blink&gt; tags
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Visitor counter (deterministic fake based on date)
+        var today = new Date();
+        var dayOfYear = Math.floor((today - new Date(today.getFullYear(), 0, 0)) / 86400000);
+        document.getElementById('visitor-count').textContent =
+            String(1000 + dayOfYear * 7 + today.getHours()).padStart(6, '0');
+
+        // Last updated date
+        document.getElementById('last-updated').textContent =
+            today.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+
+        // Generate stars
+        var starsEl = document.getElementById('stars');
+        for (var i = 0; i < 50; i++) {
+            var star = document.createElement('div');
+            star.className = 'star';
+            star.textContent = '\u2729';
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.animationDelay = Math.random() * 2 + 's';
+            star.style.fontSize = (6 + Math.random() * 8) + 'px';
+            starsEl.appendChild(star);
+        }
+    </script>
+</body>
+</html>
